@@ -9,9 +9,9 @@ Forked from [tree-sitter-wasms](https://github.com/Gregoor/tree-sitter-wasms) to
 ## Installation
 
 ```bash
-pnpm add @pleaseai/tree-sitter-wasms
+bun add @pleaseai/tree-sitter-wasms
 # or
-yarn add @pleaseai/tree-sitter-wasms
+pnpm add @pleaseai/tree-sitter-wasms
 # or
 npm install @pleaseai/tree-sitter-wasms
 ```

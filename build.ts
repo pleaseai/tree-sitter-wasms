@@ -10,7 +10,7 @@ const langArg = process.argv[2];
 
 if (!langArg) {
 	console.error("Error: Language argument is required");
-	console.error("Usage: npm run build <language>");
+	console.error("Usage: bun run build <language>");
 	console.error("Example: npm run build javascript");
 	process.exit(1);
 }
@@ -107,9 +107,9 @@ async function buildParserWASM(
 	ensureTreeSitterJson(cwd, name);
 
 	if (generate) {
-		await execFile("npx", ["tree-sitter", "generate"], { cwd });
+		await execFile("bunx", ["tree-sitter", "generate"], { cwd });
 	}
-	await execFile("npx", ["tree-sitter", "build", "--wasm", cwd]);
+	await execFile("bunx", ["tree-sitter", "build", "--wasm", cwd]);
 	console.log(`✅ Finished building ${label}`);
 }
 
