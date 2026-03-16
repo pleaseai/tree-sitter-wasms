@@ -1,25 +1,25 @@
-# @repomix/tree-sitter-wasms
+# @pleaseai/tree-sitter-wasms
 
 Prebuilt WASM binaries for tree-sitter's language parsers.
 
-Forked from [tree-sitter-wasms](https://github.com/Gregoor/tree-sitter-wasms) to include only the languages needed for Repomix.
+Forked from [tree-sitter-wasms](https://github.com/Gregoor/tree-sitter-wasms) to include only the languages needed for PleaseAI.
 
-**NPM Package**: https://www.npmjs.com/package/@repomix/tree-sitter-wasms
+**NPM Package**: https://www.npmjs.com/package/@pleaseai/tree-sitter-wasms
 
 ## Installation
 
 ```bash
-pnpm add @repomix/tree-sitter-wasms
+pnpm add @pleaseai/tree-sitter-wasms
 # or
-yarn add @repomix/tree-sitter-wasms
+yarn add @pleaseai/tree-sitter-wasms
 # or
-npm install @repomix/tree-sitter-wasms
+npm install @pleaseai/tree-sitter-wasms
 ```
 
 ## Usage
 
 ```ts
-import treeSitterRust from "@repomix/tree-sitter-wasms/out/tree-sitter-rust.wasm"
+import treeSitterRust from "@pleaseai/tree-sitter-wasms/out/tree-sitter-rust.wasm"
 parser.setLanguage(treeSitterCpp);
 ```
 
@@ -27,4 +27,4 @@ parser.setLanguage(treeSitterCpp);
 
 This package includes WASM binaries for tree-sitter language parsers listed in [package.json](./package.json) `devDependencies` (packages starting with `tree-sitter-`).
 
-You can also browse all available WASM files at https://unpkg.com/browse/@repomix/tree-sitter-wasms@latest/out/
+You can also browse all available WASM files at https://unpkg.com/browse/@pleaseai/tree-sitter-wasms@latest/out/
