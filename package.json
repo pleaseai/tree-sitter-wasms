@@ -1,23 +1,26 @@
 {
-	"name": "@repomix/tree-sitter-wasms",
+	"name": "@pleaseai/tree-sitter-wasms",
 	"version": "0.1.16",
 	"type": "module",
 	"description": "Prebuilt WASM binaries for tree-sitter's language parsers.",
-	"repository": "https://github.com/repomix/tree-sitter-wasms",
+	"repository": "https://github.com/pleaseai/tree-sitter-wasms",
 	"author": "yamadashy <koukun0120@gmail.com>, Gregor <gregorwbr@gmail.com>, Menci <huanghaorui301@gmail.com>",
 	"license": "Unlicense",
 	"publishConfig": {
 		"access": "public"
 	},
 	"scripts": {
-		"build": "tsx build.ts",
-		"lint": "node --run lint-biome && node --run lint-oxlint && node --run lint-ts",
+		"build": "bun run build.ts",
+		"lint": "bun run lint-biome && bun run lint-oxlint && bun run lint-ts",
 		"lint-biome": "biome check --write",
 		"lint-oxlint": "oxlint --fix",
 		"lint-ts": "tsgo --noEmit",
 		"pinact-run": "pinact run",
 		"pinact-check": "pinact run --check"
 	},
+	"trustedDependencies": [
+		"tree-sitter-cli"
+	],
 	"devDependencies": {
 		"@biomejs/biome": "^2.3.4",
 		"@types/node": "^24.10.0",
@@ -40,7 +43,6 @@
 		"tree-sitter-swift": "^0.7.1",
 		"tree-sitter-typescript": "^0.23.2",
 		"tree-sitter-vue": "https://github.com/tree-sitter-grammars/tree-sitter-vue#22bdfa6c9fc0f5ffa44c6e938ec46869ac8a99ff",
-		"tsx": "^4.21.0",
 		"typescript": "^5.9.3"
 	},
 	"files": [
